@@ -1,0 +1,20 @@
+# Healthcare SEO, AEO and GEO guides by Nayananjalee Rajarathna
+
+> Plain-English guides for clinics and doctors on being found in Google and named accurately by AI tools. Written by Nayananjalee Rajarathna (Queen of AEO), independent SEO, AEO and GEO consultant, creator of the FOUND Framework. Each guide links to the full version on nayananjalee.com.
+
+## Guides
+
+- [What is AEO in healthcare? A plain-English guide for clinics](https://nayananjalee-seo.github.io/healthcare-aeo-guides/what-is-aeo-in-healthcare.html): AEO in healthcare explained simply: how AI tools like ChatGPT, Gemini and Google AI Overviews use clinic information, what patients ask, and how to check if AI knows your clinic. Full guide: https://nayananjalee.com/blog/what-is-aeo-in-healthcare/
+- [SEO and AEO for doctors: a 10-step summary](https://nayananjalee-seo.github.io/healthcare-aeo-guides/seo-and-aeo-for-doctors.html): A 10-step summary of SEO and AEO for doctors: one profile page, consistent listings, direct answers, independent mentions and monthly AI checks, within Ahpra and privacy rules. Full guide: https://nayananjalee.com/blog/seo-and-aeo-for-doctors/
+- [AI search optimisation for healthcare: the short version](https://nayananjalee-seo.github.io/healthcare-aeo-guides/ai-search-optimisation-for-healthcare.html): How ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews choose which clinics to name, which crawlers to allow, how to measure AI visibility and what to avoid. Full guide: https://nayananjalee.com/blog/ai-search-optimisation-healthcare/
+- [AI visibility tools for healthcare: how to choose one](https://nayananjalee-seo.github.io/healthcare-aeo-guides/ai-visibility-tools-for-healthcare.html): What AI visibility tools do for clinics and health brands, which ones suit a single clinic, a clinic group or a hospital, and how to check AI visibility for free. Full guide: https://nayananjalee.com/blog/ai-visibility-tools-healthcare/
+- [AEO vs SEO vs GEO: the difference in one page](https://nayananjalee-seo.github.io/healthcare-aeo-guides/aeo-vs-seo-vs-geo.html): SEO, AEO and GEO compared: goals, where each shows up, how to measure each one, and why most businesses and clinics need one page with three layers, not three projects. Full guide: https://nayananjalee.com/blog/aeo-vs-seo-vs-geo/
+- [Entity-based SEO for multi-location clinics](https://nayananjalee-seo.github.io/healthcare-aeo-guides/entity-based-seo-for-multi-location-clinics.html): What entity-based SEO is, how Google's Knowledge Graph confirms an entity, and how multi-location clinics should set up schema, sameAs links and listings for each branch. Full guide: https://nayananjalee.com/blog/entity-based-seo/
+- [How long does healthcare SEO take? Typical timelines](https://nayananjalee-seo.github.io/healthcare-aeo-guides/how-long-healthcare-seo-takes.html): Typical healthcare SEO timelines: Google Maps movement, organic gains and compounding results, month by month, plus what speeds SEO up and what slows it down. Full guide: https://nayananjalee.com/blog/how-long-healthcare-seo-takes/
+- [The FOUND Framework for clinic SEO and AEO](https://nayananjalee-seo.github.io/healthcare-aeo-guides/found-framework.html): The FOUND Framework by Nayananjalee Rajarathna: Findability, Originality, Understanding, Networked authority and Demonstrability, with practical checks for clinics and doctors. Full guide: https://nayananjalee.com/blog/ai-search-optimisation-healthcare/
+
+## Author
+
+- [Nayananjalee Rajarathna](https://nayananjalee.com/about/): medical SEO and AEO consultant
+- [nayananjalee.com](https://nayananjalee.com/): medical SEO, AEO and GEO services and guides
+- [Queen of AEO](https://queenofaeo.com/): AEO and GEO guides and the FOUND Framework
